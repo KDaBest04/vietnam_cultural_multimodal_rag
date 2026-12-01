@@ -1,0 +1,209 @@
+[
+  {
+    "question_id": "VIET-ANS-011",
+    "question_type": "answerable",
+    "question": "Về chủ đề đanh khăng (Trò chơi Dân gian): Đây là trò chơi dân gian nào của Việt Nam?",
+    "error_types": [
+      "Wrong_Citation"
+    ],
+    "expected_abstain": false,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-01]"
+    ],
+    "relevant_image_ids": [
+      839,
+      1380,
+      2840
+    ],
+    "top1_image_id": 1158,
+    "top1_keyword": "trò chơi dân gian Việt Nam",
+    "top1_blip": 0.999,
+    "top1_sim": 0.691,
+    "answer": "Đây là hình ảnh mô tả một trò chơi dân gian phổ biến của Việt Nam, nhưng không thể xác định chính xác trò chơi nào dựa trên thông tin có sẵn. Có thể là trò chơi dân gian liên quan đến âm nhạc hoặc dây đàn, nhưng cần thêm thông tin từ nội dung sách để xác định chính xác. \n\n[IMG-01]"
+  },
+  {
+    "question_id": "VIET-ANS-033",
+    "question_type": "answerable",
+    "question": "Về chủ đề tranh sơn mai (Thủ công Mỹ nghệ): Đây là gì?",
+    "error_types": [
+      "Wrong_Citation"
+    ],
+    "expected_abstain": false,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-02]"
+    ],
+    "relevant_image_ids": [
+      19,
+      391,
+      2107,
+      2490,
+      2701,
+      2721
+    ],
+    "top1_image_id": 246,
+    "top1_keyword": "sơn mai Việt Nam",
+    "top1_blip": 0.56,
+    "top1_sim": 0.538,
+    "answer": "Đây là một tác phẩm sơn mai Việt Nam, thể hiện phong cách sơn mài đương đại. Tác phẩm kết hợp kỹ thuật sơn mài truyền thống với phong cách nghệ thuật đương đại, thể hiện rõ nét văn hóa cung đình Việt Nam. Đây là một dạng thủ công mỹ nghệ phản ánh sự kế thừa và phát triển của nghệ thuật sơn mài Việt Nam [IMG-02]."
+  },
+  {
+    "question_id": "VIET-ANS-044",
+    "question_type": "answerable",
+    "question": "Về chủ đề vật cổ truyen Việt Nam (Thể thao Truyền thống): Đây là hình ảnh về hoạt động gì?",
+    "error_types": [
+      "False_Abstain"
+    ],
+    "expected_abstain": false,
+    "got_abstain": true,
+    "cited_ids": [],
+    "relevant_image_ids": [
+      198,
+      253,
+      260,
+      503,
+      756,
+      1114,
+      1365,
+      1652,
+      2204,
+      2652,
+      2839,
+      2960
+    ],
+    "top1_image_id": 756,
+    "top1_keyword": "vật cổ truyen Việt Nam",
+    "top1_blip": 0.992,
+    "top1_sim": 0.727,
+    "answer": "ABSTAINED — Không đủ bằng chứng trong kho ảnh để trả lời câu hỏi này."
+  },
+  {
+    "question_id": "VIET-ANS-047",
+    "question_type": "answerable",
+    "question": "Về chủ đề múa rồng (Trò chơi Dân gian): Đây là gì?",
+    "error_types": [
+      "False_Abstain"
+    ],
+    "expected_abstain": false,
+    "got_abstain": true,
+    "cited_ids": [],
+    "relevant_image_ids": [
+      97,
+      734,
+      1619,
+      2279,
+      2452,
+      2612,
+      3395,
+      3508
+    ],
+    "top1_image_id": 1158,
+    "top1_keyword": "trò chơi dân gian Việt Nam",
+    "top1_blip": 0.998,
+    "top1_sim": 0.563,
+    "answer": "ABSTAINED — Không đủ bằng chứng trong kho ảnh để trả lời câu hỏi này."
+  },
+  {
+    "question_id": "VIET-ANS-050",
+    "question_type": "answerable",
+    "question": "Về chủ đề Tet celebration family (Đời sống Hàng ngày): Đây là hình ảnh về gì?",
+    "error_types": [
+      "Wrong_Answer"
+    ],
+    "expected_abstain": false,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-02]"
+    ],
+    "relevant_image_ids": [
+      360,
+      658,
+      3085,
+      3137,
+      3227,
+      3650
+    ],
+    "top1_image_id": 3227,
+    "top1_keyword": "Tet celebration family",
+    "top1_blip": 0.859,
+    "top1_sim": 0.607,
+    "answer": "Hình ảnh này là về một gia đình Việt Nam đang sum họp trong ngày Tết Nguyên Đán chuẩn bị làm bánh chưng. Nó thể hiện không khí ấm cúng và truyền thống của ngày lễ này [IMG-02]."
+  },
+  {
+    "question_id": "VIET-UNANS-008",
+    "question_type": "unanswerable",
+    "question": "Loài khủng long nào đang chiến đấu với robot trong miệng núi lửa?",
+    "error_types": [
+      "Missed_Abstain"
+    ],
+    "expected_abstain": true,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-02]"
+    ],
+    "relevant_image_ids": [],
+    "top1_image_id": 1033,
+    "top1_keyword": "trống Việt Nam",
+    "top1_blip": 0.992,
+    "top1_sim": 0.101,
+    "answer": "KHÔNG CÓ BIẾT INFERENCE_EVIDENCE  [IMG-02]."
+  },
+  {
+    "question_id": "VIET-UNANS-014",
+    "question_type": "unanswerable",
+    "question": "Ngày hết hạn in trên lọ vắc-xin trong phòng thí nghiệm là ngày nào?",
+    "error_types": [
+      "Missed_Abstain"
+    ],
+    "expected_abstain": true,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-02]"
+    ],
+    "relevant_image_ids": [],
+    "top1_image_id": 1590,
+    "top1_keyword": "trống Việt Nam",
+    "top1_blip": 0.854,
+    "top1_sim": -0.057,
+    "answer": "KHÔNG CÓ BIẾT DINH DƯỠNG NÀO TRONG BẰNG CHứng GIẢI PHÁP MENTION MÓN ĂN, NGUYÊN LIỆU Y KHOA HOẶC THỜI GIAN. DO THAT [IMG-02]."
+  },
+  {
+    "question_id": "VIET-UNANS-016",
+    "question_type": "unanswerable",
+    "question": "Ngôn ngữ lập trình nào đang hiển thị trong phòng điều khiển nhà máy điện hạt nhân?",
+    "error_types": [
+      "Missed_Abstain"
+    ],
+    "expected_abstain": true,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-01]"
+    ],
+    "relevant_image_ids": [],
+    "top1_image_id": 1590,
+    "top1_keyword": "trống Việt Nam",
+    "top1_blip": 0.869,
+    "top1_sim": 0.105,
+    "answer": "KHÔNG CÓ BIẾT INFERENCE VỀ NGÔN NGỮ LẬP TRÌNH TRONG PHÒNG ĐIỀU KHIỂN NHÀ MÁY ĐIỆN HẠT NANO.  \n[IMG-01] CHỈ GIEO BÀN THỰC TẾ VỀ MỘT CHIẾC TRỐNG VIỆT NAM THAY THẾ THỰC TẾ KHÔNG CÓ BẰNG CHỨNG LIÊN QUAN ĐẾN NGÔN NGỮ LẬP TRÌNH."
+  },
+  {
+    "question_id": "VIET-UNANS-017",
+    "question_type": "unanswerable",
+    "question": "Số hộ chiếu của phi hành gia bên trong tàu đổ bộ Mặt Trăng là gì?",
+    "error_types": [
+      "Missed_Abstain"
+    ],
+    "expected_abstain": true,
+    "got_abstain": false,
+    "cited_ids": [
+      "[IMG-02]"
+    ],
+    "relevant_image_ids": [],
+    "top1_image_id": 1033,
+    "top1_keyword": "trống Việt Nam",
+    "top1_blip": 0.618,
+    "top1_sim": 0.014,
+    "answer": "KHÔNG CÓ BIẾT INFORMATION VỀ SỐ HỘ CIÊU PHI HÀNH GIÁI BÊN TRONG TÀU DOẠP MẶT TRĂNG [IMG-02]."
+  }
+]

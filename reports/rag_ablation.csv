@@ -1,0 +1,7 @@
+﻿System,Recall@K,Answer_Correctness,Citation_Accuracy,Groundedness,Abstention_Accuracy,Avg_Latency_ms,P95_Latency_ms,Peak_VRAM_GB,RAM_RSS_GB
+Full Grounded RAG (Baseline đầy đủ),1.0,1.0,0.9167,0.9722,0.9722,4173.5,8889.6,4.177,3.344
+Full Grounded RAG (Warm Query Cache Hit),1.0,1.0,0.9167,0.9722,0.9722,0.2,0.3,3.771,3.344
+w/o BLIP-ITM Reranker,0.6667,1.0,0.5833,1.0,1.0,3373.3,8388.9,4.006,3.273
+w/o IDF Keyword Weighting,0.9167,1.0,0.8333,0.9722,0.9722,4329.6,8581.5,4.177,3.377
+w/o Text Cross-Encoder Reranker,1.0,1.0,0.9167,0.9722,0.9722,3912.4,7739.6,4.177,3.385
+w/o Stage-3 Abstention & NLI Check,1.0,1.0,0.9167,1.0,0.9722,5162.9,8395.8,4.177,3.383

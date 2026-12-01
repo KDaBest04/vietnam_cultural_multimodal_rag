@@ -1,0 +1,4 @@
+﻿System,Recall@K,Answer_Correctness,Citation_Accuracy,Groundedness,Abstention_Accuracy,Avg_Latency_ms,P95_Latency_ms,Peak_VRAM_GB,RAM_RSS_GB
+no-RAG (Qwen2.5-3B-Instruct only),0.0,0.9833,0.0,0.0,0.5714,4723.9,18683.0,2.686,2.638
+retrieval-only (CLIP+BLIP+VQA),1.0,0.4167,0.9167,1.0,0.5714,1172.2,1346.7,4.177,3.151
+full grounded RAG (Qwen2.5-3B-Instruct + All Bonuses),1.0,0.95,0.9333,0.9693,0.9429,4996.0,9411.4,4.177,3.391

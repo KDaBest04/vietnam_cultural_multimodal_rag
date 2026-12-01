@@ -1,0 +1,26 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# IDE & OS temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
+
+# Large datasets & generated FAISS/embedding artifacts
+# Reproducible via: python -m src.build_viet_cultural_index
+data/images/
+data/metadata.json
+data/mocheg_raw/
+data/viet_cultural_raw/
+artifacts/
+
+# Word reports (excluded by default to protect personal student ID/name; uncomment to publish)
+reports/*.docx

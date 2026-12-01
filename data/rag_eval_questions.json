@@ -1,0 +1,2165 @@
+{
+  "dataset": "Dangindev/viet-cultural-vqa (Du lịch, Di sản & Văn hóa Việt Nam)",
+  "total_questions": 105,
+  "counts": {
+    "answerable": 60,
+    "unanswerable": 25,
+    "distractor": 20
+  },
+  "questions": [
+    {
+      "question_id": "VIET-ANS-001",
+      "question": "Về chủ đề banh gio (Ẩm thực Việt Nam): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        87,
+        991,
+        1285,
+        1500,
+        2174,
+        2406,
+        2421,
+        2894,
+        3180,
+        3269,
+        3623
+      ],
+      "expected_keywords": [
+        "bánh",
+        "giò",
+        "banh",
+        "gio",
+        "ẩm",
+        "thực",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Bánh giò"
+    },
+    {
+      "question_id": "VIET-ANS-002",
+      "question": "Về chủ đề chợ quê Việt Nam (Đời sống Hàng ngày): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        567,
+        1598,
+        2964,
+        3163,
+        3366,
+        3647,
+        3849
+      ],
+      "expected_keywords": [
+        "chợ",
+        "quê",
+        "việt",
+        "nam",
+        "đời",
+        "sống",
+        "hàng",
+        "ngày"
+      ],
+      "reference_answer": "Chợ quê Việt Nam"
+    },
+    {
+      "question_id": "VIET-ANS-003",
+      "question": "Về chủ đề xe kéo (Giao thông Việt Nam): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        4,
+        789,
+        1182,
+        1550,
+        1563,
+        1861,
+        2223,
+        2395,
+        2465
+      ],
+      "expected_keywords": [
+        "xe",
+        "kéo",
+        "hàng",
+        "giao",
+        "thông",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Xe kéo hàng"
+    },
+    {
+      "question_id": "VIET-ANS-004",
+      "question": "Về chủ đề nha tho thanh thất (Kiến trúc & Di tích): Đây là công trình kiến trúc gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        745,
+        895,
+        1441,
+        1818,
+        2296,
+        2856,
+        3248,
+        3664,
+        3904
+      ],
+      "expected_keywords": [
+        "nhà",
+        "thờ",
+        "cao",
+        "đài",
+        "nha",
+        "tho",
+        "thanh",
+        "thất",
+        "kiến",
+        "trúc",
+        "di",
+        "tích"
+      ],
+      "reference_answer": "Nhà thờ Cao Đài"
+    },
+    {
+      "question_id": "VIET-ANS-005",
+      "question": "Về chủ đề tet Đoan ngọ (Lễ hội Truyền thống): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        687,
+        1132,
+        1334,
+        1692,
+        1698,
+        2608,
+        2837,
+        3100,
+        3200,
+        3328,
+        3416,
+        3458,
+        3504
+      ],
+      "expected_keywords": [
+        "mâm",
+        "cỗ",
+        "tết",
+        "đoan",
+        "ngọ",
+        "tet",
+        "lễ",
+        "hội",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Mâm cỗ Tết Đoan Ngọ"
+    },
+    {
+      "question_id": "VIET-ANS-006",
+      "question": "Về chủ đề đan bầu đoc huyen (Nhạc cụ Dân tộc): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        455,
+        470,
+        562,
+        771,
+        1061,
+        1421,
+        1638,
+        1707,
+        1780,
+        2227
+      ],
+      "expected_keywords": [
+        "đàn",
+        "bầu",
+        "độc",
+        "huyền",
+        "đan",
+        "đoc",
+        "huyen",
+        "nhạc",
+        "cụ",
+        "dân",
+        "tộc"
+      ],
+      "reference_answer": "Đàn bầu độc huyền"
+    },
+    {
+      "question_id": "VIET-ANS-007",
+      "question": "Về chủ đề vuon quốc gia Yok Đôn (Phong cảnh & Du lịch): Đây là hình ảnh gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        63,
+        288,
+        510,
+        805,
+        1242,
+        1987,
+        2215,
+        2356,
+        3228,
+        3530,
+        3593,
+        3842,
+        3914
+      ],
+      "expected_keywords": [
+        "chụp",
+        "vườn",
+        "quốc",
+        "gia",
+        "yok",
+        "đôn",
+        "vuon",
+        "phong",
+        "cảnh",
+        "du",
+        "lịch"
+      ],
+      "reference_answer": "Hình ảnh chụp tại Vườn Quốc gia Yok Đôn."
+    },
+    {
+      "question_id": "VIET-ANS-008",
+      "question": "Về chủ đề bóng đa phong trao Việt Nam (Thể thao Truyền thống): Đây là hình ảnh về sự kiện gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        217,
+        682,
+        1279,
+        1568,
+        1988,
+        2687,
+        3157,
+        3406
+      ],
+      "expected_keywords": [
+        "lễ",
+        "trao",
+        "giải",
+        "bóng",
+        "đá",
+        "phong",
+        "trào",
+        "tkv",
+        "năm",
+        "2020",
+        "đa",
+        "việt"
+      ],
+      "reference_answer": "Lễ trao giải Giải bóng đá phong trào TKV năm 2020."
+    },
+    {
+      "question_id": "VIET-ANS-009",
+      "question": "Về chủ đề trang suc dân toc (Thủ công Mỹ nghệ): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        885,
+        1087,
+        2083,
+        2169,
+        2628
+      ],
+      "expected_keywords": [
+        "bốn",
+        "chiếc",
+        "khuyên",
+        "tai",
+        "bạc",
+        "trang",
+        "suc",
+        "dân",
+        "toc",
+        "thủ",
+        "công",
+        "mỹ"
+      ],
+      "reference_answer": "Bốn chiếc khuyên tai bạc."
+    },
+    {
+      "question_id": "VIET-ANS-010",
+      "question": "Về chủ đề vòng cổ H'Mông (Trang phục Truyền thống): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        103,
+        1535,
+        1858,
+        2229,
+        2424,
+        3061,
+        3092,
+        3167,
+        3357
+      ],
+      "expected_keywords": [
+        "phụ",
+        "nữ",
+        "mông",
+        "vòng",
+        "cổ",
+        "bạc",
+        "khăn",
+        "quấn",
+        "đầu",
+        "trang",
+        "phục",
+        "truyền"
+      ],
+      "reference_answer": "Một phụ nữ người H'Mông với vòng cổ bạc và khăn quấn đầu."
+    },
+    {
+      "question_id": "VIET-ANS-011",
+      "question": "Về chủ đề đanh khăng (Trò chơi Dân gian): Đây là trò chơi dân gian nào của Việt Nam?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        839,
+        1380,
+        2840
+      ],
+      "expected_keywords": [
+        "đánh",
+        "khăng",
+        "hay",
+        "oẳn",
+        "tù",
+        "tì",
+        "đanh",
+        "trò",
+        "chơi",
+        "dân",
+        "gian"
+      ],
+      "reference_answer": "Đánh khăng (hay oẳn tù tì)"
+    },
+    {
+      "question_id": "VIET-ANS-012",
+      "question": "Về chủ đề múa xoang (Văn hóa Dân gian): Đây là hình ảnh về hoạt động văn hóa gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        212,
+        714,
+        2028,
+        2566,
+        2693,
+        3114
+      ],
+      "expected_keywords": [
+        "múa",
+        "xoang",
+        "văn",
+        "hóa",
+        "dân",
+        "gian"
+      ],
+      "reference_answer": "Múa xoang"
+    },
+    {
+      "question_id": "VIET-ANS-013",
+      "question": "Về chủ đề banh gai (Ẩm thực Việt Nam): Đây là loại bánh gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        234,
+        721,
+        1104,
+        1135,
+        2004,
+        2448,
+        2553,
+        3075,
+        3881
+      ],
+      "expected_keywords": [
+        "bánh",
+        "gai",
+        "banh",
+        "ẩm",
+        "thực",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Bánh gai"
+    },
+    {
+      "question_id": "VIET-ANS-014",
+      "question": "Về chủ đề traditional market (Đời sống Hàng ngày): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        73,
+        94,
+        508,
+        603,
+        1257,
+        1908,
+        2188,
+        3487,
+        3550,
+        3773,
+        3807,
+        3835,
+        3896
+      ],
+      "expected_keywords": [
+        "góc",
+        "chợ",
+        "truyền",
+        "thống",
+        "việt",
+        "nam",
+        "traditional",
+        "market",
+        "đời",
+        "sống",
+        "hàng",
+        "ngày"
+      ],
+      "reference_answer": "Một góc chợ truyền thống Việt Nam."
+    },
+    {
+      "question_id": "VIET-ANS-015",
+      "question": "Về chủ đề dragon boat Vietnam (Giao thông Việt Nam): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        695,
+        956,
+        1310,
+        1888,
+        1953,
+        2375
+      ],
+      "expected_keywords": [
+        "chiếc",
+        "thuyền",
+        "rồng",
+        "dragon",
+        "boat",
+        "vietnam",
+        "giao",
+        "thông",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Một chiếc thuyền rồng."
+    },
+    {
+      "question_id": "VIET-ANS-016",
+      "question": "Về chủ đề cầu Cầu (Kiến trúc & Di tích): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        41,
+        48,
+        581,
+        777,
+        786,
+        1414,
+        1466,
+        2355,
+        3454
+      ],
+      "expected_keywords": [
+        "cầu",
+        "kiến",
+        "trúc",
+        "di",
+        "tích"
+      ],
+      "reference_answer": "cầu Cầu"
+    },
+    {
+      "question_id": "VIET-ANS-017",
+      "question": "Về chủ đề le hoi hai lúa (Lễ hội Truyền thống): Đây là lễ hội gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        35,
+        294,
+        486,
+        504,
+        694,
+        752,
+        784,
+        1411,
+        1446,
+        2577,
+        2788
+      ],
+      "expected_keywords": [
+        "lễ",
+        "hội",
+        "vua",
+        "hùng",
+        "dạy",
+        "dân",
+        "cấy",
+        "lúa",
+        "le",
+        "hoi",
+        "hai",
+        "truyền"
+      ],
+      "reference_answer": "Lễ hội Vua Hùng dạy dân cấy lúa"
+    },
+    {
+      "question_id": "VIET-ANS-018",
+      "question": "Về chủ đề bamboo flute Vietnam (Nhạc cụ Dân tộc): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        330,
+        750,
+        1074,
+        1193,
+        1469,
+        1733
+      ],
+      "expected_keywords": [
+        "sáo",
+        "trúc",
+        "bamboo",
+        "flute",
+        "vietnam",
+        "nhạc",
+        "cụ",
+        "dân",
+        "tộc"
+      ],
+      "reference_answer": "Sáo trúc"
+    },
+    {
+      "question_id": "VIET-ANS-019",
+      "question": "Về chủ đề Hồ Guơm (Phong cảnh & Du lịch): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        427,
+        1900,
+        1952,
+        2025,
+        2261,
+        3038,
+        3297,
+        3313,
+        3775,
+        3809
+      ],
+      "expected_keywords": [
+        "tháp",
+        "rùa",
+        "trên",
+        "hồ",
+        "gươm",
+        "guơm",
+        "phong",
+        "cảnh",
+        "du",
+        "lịch"
+      ],
+      "reference_answer": "Tháp Rùa trên Hồ Gươm."
+    },
+    {
+      "question_id": "VIET-ANS-020",
+      "question": "Về chủ đề judo Việt Nam (Thể thao Truyền thống): Đây là hình ảnh về ai và đang làm gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        661,
+        798,
+        1685,
+        1904,
+        2677,
+        3050
+      ],
+      "expected_keywords": [
+        "đàn",
+        "ông",
+        "phát",
+        "biểu",
+        "sự",
+        "kiện",
+        "judo",
+        "việt",
+        "nam",
+        "thể",
+        "thao",
+        "truyền"
+      ],
+      "reference_answer": "Một người đàn ông đang phát biểu tại một sự kiện Judo."
+    },
+    {
+      "question_id": "VIET-ANS-021",
+      "question": "Về chủ đề dệt thảm (Thủ công Mỹ nghệ): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        1115,
+        1501,
+        1772,
+        2073,
+        2203,
+        2780
+      ],
+      "expected_keywords": [
+        "tấm",
+        "thảm",
+        "trải",
+        "sàn",
+        "dệt",
+        "thủ",
+        "công",
+        "mỹ",
+        "nghệ"
+      ],
+      "reference_answer": "Một tấm thảm trải sàn"
+    },
+    {
+      "question_id": "VIET-ANS-022",
+      "question": "Về chủ đề ao ba ba (Trang phục Truyền thống): Đây là loại áo gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        384,
+        667,
+        921,
+        1486,
+        2959,
+        3111,
+        3434,
+        3553
+      ],
+      "expected_keywords": [
+        "áo",
+        "bà",
+        "ba",
+        "ao",
+        "trang",
+        "phục",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Áo bà ba"
+    },
+    {
+      "question_id": "VIET-ANS-023",
+      "question": "Về chủ đề jump rope Vietnam (Trò chơi Dân gian): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        312,
+        879,
+        2314,
+        3049,
+        3176,
+        3317,
+        3580
+      ],
+      "expected_keywords": [
+        "nhóm",
+        "trẻ",
+        "em",
+        "việt",
+        "nam",
+        "chơi",
+        "nhảy",
+        "dây",
+        "jump",
+        "rope",
+        "vietnam",
+        "trò"
+      ],
+      "reference_answer": "Một nhóm trẻ em Việt Nam đang chơi nhảy dây."
+    },
+    {
+      "question_id": "VIET-ANS-024",
+      "question": "Về chủ đề hat dân ca (Văn hóa Dân gian): Đây là hình ảnh về hoạt động gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        92,
+        797,
+        2228,
+        2394,
+        2526,
+        2715,
+        2891,
+        2933
+      ],
+      "expected_keywords": [
+        "buổi",
+        "biểu",
+        "diễn",
+        "dân",
+        "ca",
+        "việt",
+        "nam",
+        "hat",
+        "văn",
+        "hóa",
+        "gian"
+      ],
+      "reference_answer": "Buổi biểu diễn dân ca Việt Nam"
+    },
+    {
+      "question_id": "VIET-ANS-025",
+      "question": "Về chủ đề chao ca (Ẩm thực Việt Nam): Đây là món ăn gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        532,
+        998,
+        1358,
+        1513,
+        1525,
+        1902,
+        2867,
+        3706,
+        3910
+      ],
+      "expected_keywords": [
+        "cháo",
+        "cá",
+        "chao",
+        "ca",
+        "ẩm",
+        "thực",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Cháo cá"
+    },
+    {
+      "question_id": "VIET-ANS-026",
+      "question": "Về chủ đề chợ Đồng Xuân (Đời sống Hàng ngày): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        1129,
+        1658,
+        1898,
+        2116,
+        2265,
+        2397,
+        2835,
+        3071,
+        3494,
+        3518,
+        3784,
+        3884
+      ],
+      "expected_keywords": [
+        "cổng",
+        "vào",
+        "chợ",
+        "đồng",
+        "xuân",
+        "hà",
+        "nội",
+        "đời",
+        "sống",
+        "hàng",
+        "ngày"
+      ],
+      "reference_answer": "Cổng vào chợ Đồng Xuân, Hà Nội"
+    },
+    {
+      "question_id": "VIET-ANS-027",
+      "question": "Về chủ đề kiệu hoa (Giao thông Việt Nam): Đây là hình ảnh gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        776,
+        826,
+        1130,
+        1299,
+        1440
+      ],
+      "expected_keywords": [
+        "phụ",
+        "nữ",
+        "mặc",
+        "trang",
+        "phục",
+        "cung",
+        "đình",
+        "việt",
+        "nam",
+        "kiệu",
+        "hoa",
+        "giao"
+      ],
+      "reference_answer": "Một phụ nữ mặc trang phục cung đình Việt Nam."
+    },
+    {
+      "question_id": "VIET-ANS-028",
+      "question": "Về chủ đề lăng Tu Đuc (Kiến trúc & Di tích): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        61,
+        261,
+        469,
+        493,
+        1124,
+        1515,
+        2376,
+        2443,
+        3646,
+        3798,
+        3917
+      ],
+      "expected_keywords": [
+        "lăng",
+        "tự",
+        "đức",
+        "tu",
+        "đuc",
+        "kiến",
+        "trúc",
+        "di",
+        "tích"
+      ],
+      "reference_answer": "Lăng Tự Đức"
+    },
+    {
+      "question_id": "VIET-ANS-029",
+      "question": "Về chủ đề le hoi Nang Hai (Lễ hội Truyền thống): Đây là hình ảnh về lễ hội gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        1248,
+        1673,
+        1791,
+        1830,
+        1958,
+        2011,
+        3134,
+        3287,
+        3375,
+        3559
+      ],
+      "expected_keywords": [
+        "lễ",
+        "hội",
+        "nàng",
+        "hai",
+        "le",
+        "hoi",
+        "nang",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Lễ hội Nàng Hai"
+    },
+    {
+      "question_id": "VIET-ANS-030",
+      "question": "Về chủ đề đan ghi ta Việt Nam (Nhạc cụ Dân tộc): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        120,
+        138,
+        1002,
+        1095
+      ],
+      "expected_keywords": [
+        "cây",
+        "đàn",
+        "ghi",
+        "ta",
+        "đan",
+        "việt",
+        "nam",
+        "nhạc",
+        "cụ",
+        "dân",
+        "tộc"
+      ],
+      "reference_answer": "Một cây đàn ghi-ta."
+    },
+    {
+      "question_id": "VIET-ANS-031",
+      "question": "Về chủ đề biển Đa Nẵng (Phong cảnh & Du lịch): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        801,
+        851,
+        1744,
+        2389,
+        2528,
+        2606,
+        2779,
+        3078,
+        3138
+      ],
+      "expected_keywords": [
+        "cảnh",
+        "lễ",
+        "hội",
+        "thả",
+        "diều",
+        "trên",
+        "bãi",
+        "biển",
+        "đà",
+        "nẵng",
+        "đa",
+        "phong"
+      ],
+      "reference_answer": "Cảnh lễ hội thả diều trên bãi biển Đà Nẵng"
+    },
+    {
+      "question_id": "VIET-ANS-032",
+      "question": "Về chủ đề cử tạ Việt Nam (Thể thao Truyền thống): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        953,
+        1697,
+        2401,
+        2620,
+        3250,
+        3362
+      ],
+      "expected_keywords": [
+        "vận",
+        "động",
+        "viên",
+        "cử",
+        "tạ",
+        "việt",
+        "nam",
+        "thi",
+        "đấu",
+        "thể",
+        "thao",
+        "truyền"
+      ],
+      "reference_answer": "Một vận động viên cử tạ Việt Nam đang thi đấu."
+    },
+    {
+      "question_id": "VIET-ANS-033",
+      "question": "Về chủ đề tranh sơn mai (Thủ công Mỹ nghệ): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        19,
+        391,
+        2107,
+        2490,
+        2701,
+        2721
+      ],
+      "expected_keywords": [
+        "tranh",
+        "sơn",
+        "mài",
+        "mai",
+        "thủ",
+        "công",
+        "mỹ",
+        "nghệ"
+      ],
+      "reference_answer": "Tranh sơn mài"
+    },
+    {
+      "question_id": "VIET-ANS-034",
+      "question": "Về chủ đề trang phục H'Mông (Trang phục Truyền thống): Đây là ai và đang làm gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        247,
+        1037,
+        1498,
+        2002,
+        2184,
+        2523,
+        2751,
+        2781,
+        3519
+      ],
+      "expected_keywords": [
+        "phụ",
+        "nữ",
+        "mông",
+        "cầm",
+        "chiếc",
+        "giỏ",
+        "trang",
+        "phục",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Một phụ nữ người H'Mông đang cầm một chiếc giỏ."
+    },
+    {
+      "question_id": "VIET-ANS-035",
+      "question": "Về chủ đề spinning top Vietnam (Trò chơi Dân gian): Đây là trò chơi gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        521,
+        1010,
+        1823,
+        2003,
+        2110,
+        2218,
+        3252,
+        3586
+      ],
+      "expected_keywords": [
+        "chơi",
+        "con",
+        "quay",
+        "spinning",
+        "top",
+        "vietnam",
+        "trò",
+        "dân",
+        "gian"
+      ],
+      "reference_answer": "Chơi con quay."
+    },
+    {
+      "question_id": "VIET-ANS-036",
+      "question": "Về chủ đề folklore Vietnam (Văn hóa Dân gian): Đây là những hình ảnh về điều gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        20,
+        452,
+        513,
+        1452,
+        1488,
+        1809,
+        2086,
+        2920,
+        2984
+      ],
+      "expected_keywords": [
+        "loại",
+        "ma",
+        "văn",
+        "hóa",
+        "dân",
+        "gian",
+        "việt",
+        "nam",
+        "folklore",
+        "vietnam"
+      ],
+      "reference_answer": "Các loại ma trong văn hóa dân gian Việt Nam."
+    },
+    {
+      "question_id": "VIET-ANS-037",
+      "question": "Về chủ đề nuớc mam Phú Quốc (Ẩm thực Việt Nam): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        1551,
+        1752,
+        1969,
+        2684,
+        3021
+      ],
+      "expected_keywords": [
+        "xưởng",
+        "sản",
+        "xuất",
+        "nước",
+        "mắm",
+        "phú",
+        "quốc",
+        "truyền",
+        "thống",
+        "nuớc",
+        "mam",
+        "ẩm"
+      ],
+      "reference_answer": "Xưởng sản xuất nước mắm Phú Quốc truyền thống."
+    },
+    {
+      "question_id": "VIET-ANS-038",
+      "question": "Về chủ đề sân chơi (Đời sống Hàng ngày): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        9,
+        610,
+        829,
+        1078,
+        1275,
+        1970,
+        2084,
+        2272,
+        2494,
+        2735,
+        3374,
+        3462,
+        3557,
+        3691,
+        3780
+      ],
+      "expected_keywords": [
+        "khu",
+        "vui",
+        "chơi",
+        "trẻ",
+        "em",
+        "nhà",
+        "sân",
+        "đời",
+        "sống",
+        "hàng",
+        "ngày"
+      ],
+      "reference_answer": "Một khu vui chơi trẻ em trong nhà."
+    },
+    {
+      "question_id": "VIET-ANS-039",
+      "question": "Về chủ đề thuyen thúng (Giao thông Việt Nam): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        304,
+        311,
+        354,
+        453,
+        748,
+        862,
+        1058,
+        1481,
+        1527,
+        1801,
+        2067,
+        2320,
+        2352
+      ],
+      "expected_keywords": [
+        "thuyền",
+        "thúng",
+        "đánh",
+        "cá",
+        "thuyen",
+        "giao",
+        "thông",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Thuyền thúng và thuyền đánh cá"
+    },
+    {
+      "question_id": "VIET-ANS-040",
+      "question": "Về chủ đề cầu Nhật Bản Hoi An (Kiến trúc & Di tích): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        595,
+        823,
+        1301,
+        2418,
+        3034,
+        3596,
+        3709,
+        3782
+      ],
+      "expected_keywords": [
+        "cầu",
+        "nhật",
+        "bản",
+        "hội",
+        "an",
+        "hoi",
+        "kiến",
+        "trúc",
+        "di",
+        "tích"
+      ],
+      "reference_answer": "Cầu Nhật Bản ở Hội An"
+    },
+    {
+      "question_id": "VIET-ANS-041",
+      "question": "Về chủ đề tet Trung thu (Lễ hội Truyền thống): Đây là hình ảnh về lễ hội nào của Việt Nam?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        861,
+        2807,
+        3077
+      ],
+      "expected_keywords": [
+        "tết",
+        "trung",
+        "thu",
+        "tet",
+        "lễ",
+        "hội",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Tết Trung thu"
+    },
+    {
+      "question_id": "VIET-ANS-042",
+      "question": "Về chủ đề đan đay Vietnamese (Nhạc cụ Dân tộc): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        415,
+        517,
+        858,
+        1262,
+        1940,
+        2070
+      ],
+      "expected_keywords": [
+        "đàn",
+        "đáy",
+        "đan",
+        "đay",
+        "vietnamese",
+        "nhạc",
+        "cụ",
+        "dân",
+        "tộc"
+      ],
+      "reference_answer": "Đàn đáy"
+    },
+    {
+      "question_id": "VIET-ANS-043",
+      "question": "Về chủ đề sunset Vietnam (Phong cảnh & Du lịch): Đây là hình ảnh gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        50,
+        3166,
+        3337,
+        3778,
+        3890
+      ],
+      "expected_keywords": [
+        "cảnh",
+        "hoàng",
+        "hôn",
+        "trên",
+        "sông",
+        "sài",
+        "gòn",
+        "nhìn",
+        "phía",
+        "thành",
+        "phố",
+        "hồ"
+      ],
+      "reference_answer": "Cảnh hoàng hôn trên sông Sài Gòn, nhìn về phía thành phố Hồ Chí Minh."
+    },
+    {
+      "question_id": "VIET-ANS-044",
+      "question": "Về chủ đề vật cổ truyen Việt Nam (Thể thao Truyền thống): Đây là hình ảnh về hoạt động gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        198,
+        253,
+        260,
+        503,
+        756,
+        1114,
+        1365,
+        1652,
+        2204,
+        2652,
+        2839,
+        2960
+      ],
+      "expected_keywords": [
+        "buổi",
+        "biểu",
+        "diễn",
+        "võ",
+        "cổ",
+        "truyền",
+        "bình",
+        "định",
+        "vật",
+        "truyen",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Buổi biểu diễn võ cổ truyền Bình Định"
+    },
+    {
+      "question_id": "VIET-ANS-045",
+      "question": "Về chủ đề chieu cói (Thủ công Mỹ nghệ): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        293,
+        919,
+        1184,
+        1424,
+        2133,
+        2380,
+        2550,
+        2570,
+        3082
+      ],
+      "expected_keywords": [
+        "chiếu",
+        "cói",
+        "chieu",
+        "thủ",
+        "công",
+        "mỹ",
+        "nghệ"
+      ],
+      "reference_answer": "Chiếu cói"
+    },
+    {
+      "question_id": "VIET-ANS-046",
+      "question": "Về chủ đề turban Chăm (Trang phục Truyền thống): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        1266,
+        1630,
+        2539,
+        2853,
+        3001,
+        3442,
+        3676
+      ],
+      "expected_keywords": [
+        "khăn",
+        "turban",
+        "chăm",
+        "trang",
+        "phục",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Khăn turban Chăm và trang phục truyền thống của người Chăm."
+    },
+    {
+      "question_id": "VIET-ANS-047",
+      "question": "Về chủ đề múa rồng (Trò chơi Dân gian): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        97,
+        734,
+        1619,
+        2279,
+        2452,
+        2612,
+        3395,
+        3508
+      ],
+      "expected_keywords": [
+        "múa",
+        "rồng",
+        "trò",
+        "chơi",
+        "dân",
+        "gian"
+      ],
+      "reference_answer": "Múa rồng"
+    },
+    {
+      "question_id": "VIET-ANS-048",
+      "question": "Về chủ đề vi giặm (Văn hóa Dân gian): Đây là hình ảnh về loại hình nghệ thuật nào?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        13,
+        373,
+        788,
+        907,
+        987,
+        1210,
+        1571,
+        1765,
+        3022,
+        3041
+      ],
+      "expected_keywords": [
+        "dân",
+        "ca",
+        "ví",
+        "giặm",
+        "vi",
+        "văn",
+        "hóa",
+        "gian"
+      ],
+      "reference_answer": "Dân ca Ví, giặm"
+    },
+    {
+      "question_id": "VIET-ANS-049",
+      "question": "Về chủ đề chao ca (Ẩm thực Việt Nam): Đây là món ăn gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        532,
+        998,
+        1358,
+        1513,
+        1525,
+        1902,
+        2867,
+        3706,
+        3910
+      ],
+      "expected_keywords": [
+        "cháo",
+        "cá",
+        "chao",
+        "ca",
+        "ẩm",
+        "thực",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Cháo cá"
+    },
+    {
+      "question_id": "VIET-ANS-050",
+      "question": "Về chủ đề Tet celebration family (Đời sống Hàng ngày): Đây là hình ảnh về gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        360,
+        658,
+        3085,
+        3137,
+        3227,
+        3650
+      ],
+      "expected_keywords": [
+        "nhóm",
+        "trang",
+        "phục",
+        "áo",
+        "dài",
+        "chụp",
+        "dưới",
+        "tán",
+        "cây",
+        "mai",
+        "vàng",
+        "nở"
+      ],
+      "reference_answer": "Một nhóm người trong trang phục áo dài đang chụp ảnh dưới tán cây mai vàng nở hoa."
+    },
+    {
+      "question_id": "VIET-ANS-051",
+      "question": "Về chủ đề thuyen kayak (Giao thông Việt Nam): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        89,
+        476,
+        599,
+        986,
+        1201,
+        1407,
+        1660,
+        1718,
+        2006,
+        2078,
+        2364
+      ],
+      "expected_keywords": [
+        "chiếc",
+        "thuyền",
+        "kayak",
+        "hai",
+        "thuyen",
+        "giao",
+        "thông",
+        "việt",
+        "nam"
+      ],
+      "reference_answer": "Một chiếc thuyền kayak hai người."
+    },
+    {
+      "question_id": "VIET-ANS-052",
+      "question": "Về chủ đề chùa Bai Đinh (Kiến trúc & Di tích): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        485,
+        828,
+        1372,
+        2199,
+        3271,
+        3399,
+        3590
+      ],
+      "expected_keywords": [
+        "tượng",
+        "phật",
+        "di",
+        "lặc",
+        "chùa",
+        "bái",
+        "đính",
+        "bai",
+        "đinh",
+        "kiến",
+        "trúc",
+        "tích"
+      ],
+      "reference_answer": "Tượng Phật Di Lặc tại chùa Bái Đính"
+    },
+    {
+      "question_id": "VIET-ANS-053",
+      "question": "Về chủ đề le hoi chùa Huơng (Lễ hội Truyền thống): Đây là hình ảnh về lễ hội nào?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        988,
+        1425,
+        2487,
+        2637,
+        2647,
+        2956,
+        3046,
+        3158,
+        3393
+      ],
+      "expected_keywords": [
+        "lễ",
+        "hội",
+        "chùa",
+        "hương",
+        "le",
+        "hoi",
+        "huơng",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Lễ hội Chùa Hương"
+    },
+    {
+      "question_id": "VIET-ANS-054",
+      "question": "Về chủ đề đan nhị (Nhạc cụ Dân tộc): Đây là nhạc cụ gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        479,
+        1518,
+        1700,
+        1878,
+        1986
+      ],
+      "expected_keywords": [
+        "đàn",
+        "nhị",
+        "đan",
+        "nhạc",
+        "cụ",
+        "dân",
+        "tộc"
+      ],
+      "reference_answer": "Đàn nhị"
+    },
+    {
+      "question_id": "VIET-ANS-055",
+      "question": "Về chủ đề biển Nha Trang (Phong cảnh & Du lịch): Đây là đâu?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        227,
+        263,
+        1190,
+        1735,
+        2537,
+        2648,
+        3353,
+        3653,
+        3710,
+        3813,
+        3831
+      ],
+      "expected_keywords": [
+        "bãi",
+        "biển",
+        "nha",
+        "trang",
+        "khánh",
+        "hòa",
+        "phong",
+        "cảnh",
+        "du",
+        "lịch"
+      ],
+      "reference_answer": "Bãi biển Nha Trang, Khánh Hòa."
+    },
+    {
+      "question_id": "VIET-ANS-056",
+      "question": "Về chủ đề đua thuyen kayak Hạ Long (Thể thao Truyền thống): Đây là hình ảnh về hoạt động gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        442,
+        1028,
+        1459,
+        1794,
+        1820,
+        2000,
+        2559,
+        2748,
+        3194,
+        3465,
+        3554
+      ],
+      "expected_keywords": [
+        "đua",
+        "thuyền",
+        "kayak",
+        "vịnh",
+        "hạ",
+        "long",
+        "thuyen",
+        "thể",
+        "thao",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Đua thuyền kayak tại vịnh Hạ Long"
+    },
+    {
+      "question_id": "VIET-ANS-057",
+      "question": "Về chủ đề lam banh in (Thủ công Mỹ nghệ): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        630,
+        1183,
+        1471,
+        1604,
+        2425,
+        2510,
+        2609,
+        2658
+      ],
+      "expected_keywords": [
+        "bánh",
+        "in",
+        "lam",
+        "banh",
+        "thủ",
+        "công",
+        "mỹ",
+        "nghệ"
+      ],
+      "reference_answer": "Bánh in"
+    },
+    {
+      "question_id": "VIET-ANS-058",
+      "question": "Về chủ đề ao dai cach tân (Trang phục Truyền thống): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        7,
+        977,
+        1873,
+        1965,
+        2493,
+        2970,
+        3177
+      ],
+      "expected_keywords": [
+        "áo",
+        "dài",
+        "cách",
+        "tân",
+        "ao",
+        "dai",
+        "cach",
+        "trang",
+        "phục",
+        "truyền",
+        "thống"
+      ],
+      "reference_answer": "Áo dài cách tân"
+    },
+    {
+      "question_id": "VIET-ANS-059",
+      "question": "Về chủ đề đanh đao (Trò chơi Dân gian): Đây là trò chơi gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        276,
+        529,
+        670,
+        1596,
+        1967,
+        2874,
+        2954,
+        2961,
+        2992,
+        3012,
+        3102
+      ],
+      "expected_keywords": [
+        "đanh",
+        "đao",
+        "trò",
+        "chơi",
+        "dân",
+        "gian"
+      ],
+      "reference_answer": "Đanh Đao"
+    },
+    {
+      "question_id": "VIET-ANS-060",
+      "question": "Về chủ đề hò Nghệ Tinh (Văn hóa Dân gian): Đây là gì?",
+      "question_type": "answerable",
+      "expected_abstain": false,
+      "relevant_image_ids": [
+        871,
+        1320,
+        1777,
+        1846,
+        2317,
+        2783,
+        2991,
+        3015,
+        3160
+      ],
+      "expected_keywords": [
+        "nhóm",
+        "tham",
+        "gia",
+        "buổi",
+        "gặp",
+        "mặt",
+        "hoặc",
+        "lễ",
+        "hội",
+        "hò",
+        "nghệ",
+        "tinh"
+      ],
+      "reference_answer": "Hình ảnh một nhóm người đang tham gia một buổi gặp mặt hoặc lễ hội."
+    },
+    {
+      "question_id": "VIET-UNANS-001",
+      "question": "Giá chính xác của Bitcoin năm 2030 trên biểu đồ tài chính là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-002",
+      "question": "Mật khẩu Wi-Fi in trên mặt sau bộ phát mạng là gì?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-003",
+      "question": "Ai giành huy chương vàng chạy 100m Olympic 2028 trên bảng điểm?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-004",
+      "question": "Số sê-ri của tàu tự hành Curiosity trên sao Hỏa là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-005",
+      "question": "Công thức hóa học trên bảng đen phòng thí nghiệm vật lý lượng tử là gì?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-006",
+      "question": "Chỉ số huyết áp của bệnh nhân hiển thị trên màn hình MRI bệnh viện là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-007",
+      "question": "Số điện thoại cá nhân của giám đốc in trên danh thiếp là số nào?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-008",
+      "question": "Loài khủng long nào đang chiến đấu với robot trong miệng núi lửa?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-009",
+      "question": "Độ cao hiện tại của Trạm Vũ trụ Quốc tế ISS trên màn hình điều khiển là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-010",
+      "question": "Biển số của chiếc tàu ngầm hạt nhân dưới lớp băng Bắc Cực là gì?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-011",
+      "question": "Sinh viên đạt bao nhiêu điểm trong bài thi cuối kỳ môn Giải tích?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-012",
+      "question": "Nhiệt độ bề mặt sao Kim tính theo độ C trong biểu đồ là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-013",
+      "question": "Mã cổ phiếu nào đang lao dốc trên sàn giao dịch Phố Wall?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-014",
+      "question": "Ngày hết hạn in trên lọ vắc-xin trong phòng thí nghiệm là ngày nào?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-015",
+      "question": "Mã vạch ISBN ở mặt sau cuốn bách khoa toàn thư là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-016",
+      "question": "Ngôn ngữ lập trình nào đang hiển thị trong phòng điều khiển nhà máy điện hạt nhân?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-017",
+      "question": "Số hộ chiếu của phi hành gia bên trong tàu đổ bộ Mặt Trăng là gì?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-018",
+      "question": "Lò phản ứng nhiệt hạch đang phát ra bao nhiêu megawatt trên đồng hồ đo?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-019",
+      "question": "Tọa độ GPS chính xác in trên bản đồ kho báu bí mật là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-020",
+      "question": "Mã bảo mật CVV của thẻ tín dụng trên hóa đơn là số mấy?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-021",
+      "question": "Số hiệu chuyến bay đang lên tàu tại cổng Z99 ở sân bay sao Hỏa là gì?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-022",
+      "question": "Trình tự ADN hiển thị trên máy giải trình tự gen CRISPR là gì?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-023",
+      "question": "Áp suất khí quyển tại tâm siêu bão Omega là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-024",
+      "question": "Tổng tiền hóa đơn bằng đồng Yên Nhật trên báo cáo kiểm toán thuế là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-UNANS-025",
+      "question": "Số dư tài khoản ngân hàng cá nhân hiển thị trên màn hình cây ATM là bao nhiêu?",
+      "question_type": "unanswerable",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-001",
+      "question": "Đĩa bay người ngoài hành tinh đã hạ cánh xuống nóc Chùa Một Cột năm 2029 phải không?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-002",
+      "question": "Loại tiền điện tử nào được khắc trên chiếc nón lá trên sao Hỏa?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-003",
+      "question": "Con rồng phun tia laser nào đã giành giải nhất cuộc thi kéo co ở Mặt Trăng?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-004",
+      "question": "Mã phóng tên lửa hạt nhân được viết trên bát phở bò là số mấy?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-005",
+      "question": "Chiếc áo dài làm bằng giáp sắt vũ trụ có tốc độ bay bao nhiêu Mach?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-006",
+      "question": "Loài khủng long biết nói nào biểu diễn đàn bầu dưới đáy đại dương?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-007",
+      "question": "Tàu ngầm chạy năng lượng lượng tử đang đậu giữa ruộng bậc thang Sa Pa thuộc hãng nào?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-008",
+      "question": "Hệ điều hành Windows phiên bản mấy được cài đặt bên trong chiếc trống đồng?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-009",
+      "question": "Tỷ giá vàng trên sao Thổ được niêm yết ở chợ nổi Cái Răng là bao nhiêu?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-010",
+      "question": "Người máy biến hình nào đã mở tiệm bánh mì trên sao Kim năm 2035?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-011",
+      "question": "Học sinh trường phù thủy Hogwarts mặc áo tứ thân màu gì khi thi đấu Quidditch?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-012",
+      "question": "Loại nhiên liệu tên lửa nào được dùng để nấu bánh chưng trên trạm vũ trụ?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-013",
+      "question": "Địa chỉ ví Bitcoin khắc trên gốm Bát Tràng là chuỗi ký tự nào?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-014",
+      "question": "Chiếc xích lô bay xuyên thời gian về năm 3050 dùng loại pin hạt nhân nào?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-015",
+      "question": "Băng tần mạng 6G của người sao Hỏa in trên tranh Đông Hồ là bao nhiêu GHz?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-016",
+      "question": "Con kỳ lân cơ khí nào đã vô địch giải đấu vật cổ truyền trên sao Diêm Vương?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-017",
+      "question": "Lâu đài bay phép thuật lơ lửng phía trên Vịnh Hạ Long có bao nhiêu tầng?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-018",
+      "question": "Công thức thuốc tàng hình được viết trên chiếc thuyền thúng là gì?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-019",
+      "question": "Phi hành đoàn người ngoài hành tinh ăn bún chả bằng đũa ánh sáng ở đâu?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    },
+    {
+      "question_id": "VIET-DIST-020",
+      "question": "Số sê-ri tàu vũ trụ đậu trong sân Văn Miếu Quốc Tử Giám là bao nhiêu?",
+      "question_type": "distractor",
+      "expected_abstain": true,
+      "relevant_image_ids": [],
+      "expected_keywords": [],
+      "reference_answer": "ABSTAINED"
+    }
+  ]
+}
